@@ -1,0 +1,88 @@
+@font-face {
+    /* nome inventato per richiamare il font */
+    font-family: 'PokeFont';
+    src: url('font/Pokemon Classic.ttf') ;
+}
+
+
+/*======================================================================
+========================================================================
+5. SCHERMATA DI FINE
+========================================================================
+========================================================================
+*/
+
+/* Rimuove i margini di default del browser */
+body {
+    margin: 0;
+    padding: 0;
+}
+
+/* La sezione ending occupa tutto lo schermo in altezza e larghezza */
+.ending {
+    position: relative;
+    width: 100%;
+    min-height: 100vh; /* Occupa l'intera altezza della finestra */
+    
+    /* Gestione dello sfondo con la GIF */
+    background-image: url('wet_groundon.gif');
+    background-size: cover;        /* GIF copra tutto lo schermo */
+    background-position: center;   /* Centra la GIF */
+    background-repeat: no-repeat; 
+    /* Centra lo sfondo al suo interno */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Contenitore che tiene insieme i pezzi */
+.content {
+    position: relative;
+    width: 160px; /* Larghezza base dello sfondo */
+}
+
+.win-text {
+    /* Applichiamo il font personalizzato caricato sopra */
+    font-family: 'PokeFont', sans-serif;
+    /* Dimensioni e colore del testo */
+    font-size: 124px;
+    color: #F5DF97;
+    text-align: center;
+    
+    /* Posizionamento */
+    position: absolute;
+    top: -300px;
+    left: 50%;
+    transform: translateX(-50%); /* Centra in orizzontale */
+    
+    /* Un tocco di stile: un'ombra per renderlo leggibile sullo sfondo */
+    text-shadow: 5px 5px 0px #000;
+    white-space: nowrap; /* Impedisce che il testo vada a capo da solo */
+    z-index: 10;
+}
+.tasti {
+    position: absolute;
+    bottom: 40%;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    flex-direction: column;
+    gap: 10px; /* spaizatura */
+    width: 420px;
+
+}
+
+.btn {
+    font-family: 'PokeFont', sans-serif;
+    font-size: 13px;
+    text-align: center;
+    background-color: #ffffff;
+    color: black;
+    padding: 20px 10px;
+    border: 3px solid rgb(116,106, 134); /* Bordo esterno grigio */
+    border-radius: 1px;
+    
+    /* Gestione delle ombre: crea il bordo esterno nero di 3 pixel */
+    box-shadow: 0 4px 0 3px #1e1a24;
+    cursor: pointer; /* Mostra il cursore normale invece della manina da link */
+}
